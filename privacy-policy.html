@@ -16,7 +16,7 @@
 </head>
 <body>
 <h1>PRIVACY POLICY</h1>
-<p class="subtitle">Last updated: December 1, 2026</p>
+<p class="subtitle">Last updated: December 3, 2026</p>
 <p>This Privacy Notice describes how the individual developer of <strong>Crochet Note</strong> ("we," "us," or "our") processes personal information when you use the app or contact us for support. It covers the iOS and Android versions, including differences between earlier releases and the updated releases described below.</p>
 <ul><li>Use Crochet Note to organize crochet projects and their parts, record rows, stitches, working time, notes, materials and photos, and generate images of your project records.</li>
 <li>Save generated images to your photo library or use your device's sharing features.</li>
@@ -50,7 +50,7 @@
 <h2 id="infocollect">1. WHAT INFORMATION DO WE COLLECT?</h2>
 <h3>Local crochet project data</h3>
 <p>Your project and part names, notes, row and stitch counts, working time, material details, photos and app settings are stored locally on your device in normal use. Crochet Note does not provide an account-based cloud synchronization service for these records. The app does not routinely upload your project records or photos to our services.</p>
-<p>When you select or take a photo, the app uses it for your project records. When you generate and save a project image, the app writes the image to your device or photo library as requested. You may choose to share saved images using other apps or services. Those services and any operating-system backup or photo synchronization features you enable are governed by their own privacy policies and settings.</p>
+<p>When you select or take a photo, the app uses it for your project records. You can save a generated project image to your photo library or share it directly from the app. Sharing uses your device’s system sharing options and does not require saving the image to your photo library first. You choose the recipient, app, or service that receives the image. Those services and any operating-system backup or photo synchronization features you enable are governed by their own privacy policies and settings.</p>
 <h3>Information you voluntarily provide</h3>
 <p><strong>User feedback and support.</strong> When you submit feedback, the app sends the feedback category, message, app version, build number, platform (iOS or Android), app identifier and submission timestamp to Google Cloud Firestore. In updated releases, the feedback form no longer requests an email address; the legacy email field is sent as an empty string for compatibility. Earlier releases may allow you to provide an email address. The updated feedback form does not submit a user ID, device ID or Analytics installation identifier. Feedback is automatically forwarded to our support mailbox for review. If you contact us directly by email, we receive your email address and message. Please do not include sensitive personal information or unnecessary private project details. Information you voluntarily include in a message may identify you.</p>
 <h3>Information automatically processed</h3>
@@ -73,6 +73,7 @@
 <p>Feedback is stored in Firestore and forwarded to our support mailbox. Forwarding does not automatically delete the original record. We retain feedback and related correspondence as needed for support, issue resolution and applicable legal obligations. You may contact us to request deletion.</p>
 <p>Our Google Analytics property is configured to retain event-level and user-level data subject to its retention controls for 14 months, with the user retention period reset on new activity. Aggregate reports and other service data may be subject to different retention rules. See <a href="https://support.google.com/analytics/answer/7667196">Google Analytics data retention information</a>.</p>
 <p>Google applies service-specific retention practices to Firebase technical data and historical crash reports. See <a href="https://firebase.google.com/support/privacy">Firebase retention information</a>.</p>
+<p>When you share a generated image, the app keeps a temporary PNG in its own cache so the selected recipient, app, or service can read it. On later share attempts, the app tries to remove temporary share files older than 24 hours. Files may remain longer if no further share is attempted or if cleanup does not complete.</p>
 <p>You can manage and delete local project records in the app. Uninstalling the app generally removes its local app data, but exported photos and copies held in system backups or other services may remain. Uninstalling does not delete information previously sent to Firebase or our support mailbox.</p>
 <h2 id="infosafe">7. HOW DO WE KEEP YOUR INFORMATION SAFE?</h2>
 <p>We aim to use reasonable technical and organizational safeguards to protect information we process. No electronic transmission or storage system can be guaranteed to be completely secure.</p>
